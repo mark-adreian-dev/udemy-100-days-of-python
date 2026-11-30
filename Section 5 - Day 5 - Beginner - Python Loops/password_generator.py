@@ -36,7 +36,7 @@ for i in range(0, nr_numbers):
 
 
 password = ""
-shuffle(characters)
+random.shuffle(characters)
 for i in range(0, len(characters)):
     password += characters[i]
 
