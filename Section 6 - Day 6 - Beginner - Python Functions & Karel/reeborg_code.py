@@ -39,7 +39,7 @@ while not at_goal():
         jump()
 
 
-# Reeborg Code Hurldle 4
+# Reeborg Code Maze
 def turn_right():
     turn_left() 
     turn_left() 
