@@ -49,7 +49,6 @@ def calculator():
                 print("Calculator stopped. Goodbye!")
             
         
-
 calculator()
 
 
